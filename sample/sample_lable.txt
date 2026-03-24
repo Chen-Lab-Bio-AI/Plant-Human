@@ -1,0 +1,10 @@
+Sample	Altitude_type
+JQ1	Highland
+JQ10	Highland
+JQ100	Mix
+JQ1000	Highland
+JQ1001	Highland
+JQ1002	Highland
+JQ1003	Lowland
+JQ1005	Lowland
+JQ1009	Mix
