@@ -1,6 +1,6 @@
 
 # Plant-Human 
-*** ***
+
 **Model overview**
 Plant-Human is a groundbreaking cross species genome basic model, which aims to decode and bridge the genetic language of human and plant life fields. By deeply fusing massive single nucleotide polymorphism (SNP) data for pre training, it constructs a unified knowledge representation space that is proficient in two domain biological genetic laws. On this basis, the model is endowed with the powerful ability to accurately evaluate the impact of genetic variation on biological phenotypes through the multi task learning framework, which provides a new computing paradigm for precision medicine, intelligent breeding and basic life science research.
   
@@ -22,7 +22,7 @@ Plant domain: it collects the pan genomic SNP data of important crops such as ri
 
 <br><br>  
 ##  Environment Installation
-*** ***
+
 ### step1: update git
 #### centos  
 sudo yum update  
@@ -54,7 +54,7 @@ pip install -r requirements_Data.txt -i https://mirrors.aliyun.com/pypi/simple/
 <br><br> 
 
 ## Data preprocessing
-*** ***
+
 ### step1 Parsing SNP and SV VCF files
 **python file:**  
 ./scripts/step1_data_process_for_extracting_snp_sv.py  
@@ -109,7 +109,7 @@ all_seqs.fasta
 <br><br> 
 
 ## Team introduction and contact us
-*** ***
+
 **Dr. chenjiayue**, professor and doctoral supervisor of the school of agriculture and biotechnology, Zhejiang University.   
 Email: chenjiayue@zju.edu.cn  
 Address: Room 411, agricultural science and education building, Zijingang Campus, Zhejiang University  
